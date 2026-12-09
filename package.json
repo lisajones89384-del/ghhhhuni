@@ -1,0 +1,9 @@
+{
+  "name": "uniswap-learning-journal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node generate-config.js",
+    "start": "npm run build && npx serve ."
+  }
+}

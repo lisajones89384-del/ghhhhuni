@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uniswap Learning Journal</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Generated config (REDIRECT_URL inject karta hai) -->
+    <script src="config.js"></script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">✿</span> Uniswap Learning Journal
+            </div>
+            <nav class="nav-links">
+                <a href="#guides">Articles</a>
+                <a href="#uniswap-101">Uniswap 101</a>
+                <a href="#security">Safety</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <a href="#" class="btn btn-primary nav-btn uniswap-link">Official Site</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="container hero">
+        <div class="hero-content">
+            <span class="badge">✦ Independent DeFi Learning Blog</span>
+            <h1>Understand Uniswap. <span class="text-pink">Explore DeFi with confidence.</span></h1>
+            <p>Clear, practical explanations about decentralized exchanges, token swaps, liquidity pools, wallet security, and the wider on-chain ecosystem — written for curious beginners and active users alike.</p>
+            <div class="hero-buttons">
+                <a href="#guides" class="btn btn-dark">Explore the articles →</a>
+                <a href="#" class="btn btn-outline uniswap-link">Visit Uniswap ↗</a>
+            </div>
+            <div class="hero-disclaimer">
+                <span>🔒 Plain-language guides</span>
+                <span>🛡️ Safety-first education</span>
+            </div>
+            <p class="hero-footnote">Independent educational resource. This is not operated by or affiliated with Uniswap Labs. Always verify official links before connecting a wallet.</p>
+        </div>
+
+        <div class="hero-card">
+            <div class="hero-card-header">
+                <h4>Your DeFi reading list</h4>
+                <span class="pink-icon">📚</span>
+            </div>
+            <div class="hero-card-list">
+                <div class="hero-card-item">
+                    <div class="hero-card-icon">01</div>
+                    <div>
+                        <h5>Decentralized exchanges</h5>
+                        <p>How smart contracts enable peer-to-peer swaps</p>
+                    </div>
+                </div>
+                <div class="hero-card-item">
+                    <div class="hero-card-icon">02</div>
+                    <div>
+                        <h5>Liquidity and pricing</h5>
+                        <p>Why pool depth and trade size affect quotes</p>
+                    </div>
+                </div>
+                <div class="hero-card-item">
+                    <div class="hero-card-icon">03</div>
+                    <div>
+                        <h5>Wallet safety</h5>
+                        <p>How to review approvals and transaction prompts</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-card-footer">
+                <span class="pink-icon">ℹ️</span> Learn first, verify independently. Never share your recovery phrase.
+            </div>
+        </div>
+    </section>
+
+    <!-- LATEST GUIDES -->
+    <section class="container latest-guides" id="guides">
+        <div class="section-header">
+            <div>
+                <span class="section-label">The latest guides</span>
+                <h2>Explore the Uniswap ecosystem</h2>
+            </div>
+            <p>A practical library for understanding the concepts behind decentralized trading and on-chain participation.</p>
+        </div>
+
+        <div class="guides-grid">
+            <div class="guide-card">
+                <div class="guide-tag">Uniswap Basics &nbsp;•&nbsp; 6 min read</div>
+                <h3>What is Uniswap? A beginner-friendly introduction</h3>
+                <p>Learn how decentralized exchanges let people swap tokens directly from a self-custody wallet.</p>
+                <a href="#" class="link-arrow uniswap-link">Read article →</a>
+            </div>
+            <div class="guide-card">
+                <div class="guide-tag">How Swaps Work &nbsp;•&nbsp; 8 min read</div>
+                <h3>How token swaps, routes, and fees work</h3>
+                <p>Understand token pairs, price impact, slippage, network gas, and swap quotes.</p>
+                <a href="#" class="link-arrow uniswap-link">Read article →</a>
+            </div>
+            <div class="guide-card">
+                <div class="guide-tag">Wallet Safety &nbsp;•&nbsp; 5 min read</div>
+                <h3>A practical checklist before you sign</h3>
+                <p>Learn to review website addresses, token contracts, wallet prompts, and approvals.</p>
+                <a href="#" class="link-arrow uniswap-link">Read article →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- UNISWAP 101 -->
+    <section class="uniswap-101" id="uniswap-101">
+        <div class="container">
+            <span class="section-label">Uniswap 101</span>
+            <h2>What is Uniswap?</h2>
+            <p>Uniswap is a decentralized exchange ecosystem built around smart contracts. Users can interact with supported contracts from their own wallets to exchange eligible tokens on supported networks.</p>
+            <p>Many Uniswap pools use automated market-maker mechanisms. Liquidity providers deposit token assets into pools, and pool pricing mechanisms help determine swap rates. The rate a user receives can be affected by pool liquidity, trade size, network conditions, and changes in the market while a transaction is pending.</p>
+            <p>Using a decentralized application does not remove risk. Smart contracts can contain vulnerabilities, token projects can be unreliable, interfaces can be impersonated, and transactions may be irreversible once confirmed. Read transaction details carefully and independently verify links.</p>
+            <a href="#" class="btn btn-primary mt-16 uniswap-link">Open the official Uniswap app ↗</a>
+        </div>
+    </section>
+
+    <!-- HOW SWAPS WORK (DARK) -->
+    <section class="how-swaps">
+        <div class="container">
+            <span class="section-label dark-label">How swaps work</span>
+            <h2>Know what you're reviewing</h2>
+            <p>A token swap involves more than choosing two assets. Understand the quote and the transaction your wallet is asking you to approve.</p>
+
+            <div class="swaps-grid">
+                <div class="swap-card">
+                    <h4>Quote</h4>
+                    <p>The estimated amount of the output you may receive. Market movements can change the final amount.</p>
+                </div>
+                <div class="swap-card">
+                    <h4>Price impact</h4>
+                    <p>How your trade may affect the pool price, often influenced by trade size and available liquidity.</p>
+                </div>
+                <div class="swap-card">
+                    <h4>Slippage</h4>
+                    <p>The difference between the expected price and the execution price you are willing to tolerate.</p>
+                </div>
+                <div class="swap-card">
+                    <h4>Network fee</h4>
+                    <p>A fee paid to the blockchain for processing the transaction. It can vary with demand.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECURITY CHECKLIST -->
+    <section class="container security" id="security">
+        <div class="security-header">
+            <span class="pink-icon large-icon">🛡️</span>
+            <div>
+                <span class="section-label">Security checklist</span>
+                <h2>Pause before you approve</h2>
+            </div>
+        </div>
+
+        <div class="checklist-grid">
+            <div class="checklist-item">
+                <span class="check-icon">✓</span>
+                <p>Check the domain carefully and avoid sponsored or unsolicited look-alike links.</p>
+            </div>
+            <div class="checklist-item">
+                <span class="check-icon">✓</span>
+                <p>Verify the network and token contract address from trustworthy sources.</p>
+            </div>
+            <div class="checklist-item">
+                <span class="check-icon">✓</span>
+                <p>Read wallet prompts, spender permissions, recipients, and amounts before signing.</p>
+            </div>
+            <div class="checklist-item">
+                <span class="check-icon">✓</span>
+                <p>Be cautious with unlimited token approvals and review existing permissions.</p>
+            </div>
+            <div class="checklist-item">
+                <span class="check-icon">✓</span>
+                <p>Never share your seed phrase, recovery phrase, private key, or one-time password.</p>
+            </div>
+            <div class="checklist-item">
+                <span class="check-icon">✓</span>
+                <p>Ignore direct messages promising guaranteed profits, airdrops, or urgent recovery.</p>
+            </div>
+        </div>
+        <p class="security-footnote">This checklist is educational and cannot guarantee the safety of a transaction or smart contract.</p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2>Frequently asked questions</h2>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Is this the official Uniswap website?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No, this is an independent educational resource. We are not affiliated with Uniswap Labs. Always verify the official URL before connecting your wallet.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Does this blog provide financial advice?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. The content provided here is for educational purposes only and should not be construed as financial, investment, or trading advice.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Do I need a wallet to read these guides?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Not at all. You can read all our guides without connecting a wallet. A wallet is only needed if you intend to interact with decentralized applications.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can a blockchain transaction be reversed?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Generally, no. Once a transaction is confirmed on a blockchain, it is immutable and cannot be reversed. Always double-check details before signing.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-cta">
+                <h3>Ready to explore further?</h3>
+                <p>Continue to the official Uniswap app only after checking the domain and reviewing the risks.</p>
+                <a href="#" class="btn btn-primary uniswap-link">Visit Uniswap ↗</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ALL GUIDES -->
+    <section class="container all-guides">
+        <div class="all-guides-header">
+            <span class="section-label">Uniswap questions, answered</span>
+            <h2>20 practical guides to Uniswap and DeFi</h2>
+            <p>Explore focused explainers on token swaps, liquidity, gas fees, wallet permissions, and common DeFi risks. Each guide has its own page and search metadata.</p>
+        </div>
+
+        <div class="guides-grid-3">
+            <div class="guide-card">
+                <div class="guide-tag">Guide 01</div>
+                <h3>What is Uniswap?</h3>
+                <p>Learn the basics of Uniswap and decentralized token exchanges.</p>
+                <a href="#" class="link-arrow uniswap-link">Read answer →</a>
+            </div>
+            <div class="guide-card">
+                <div class="guide-tag">Guide 02</div>
+                <h3>How Does Uniswap Work?</h3>
+                <p>Understand smart contracts, liquidity pools, and token swaps.</p>
+                <a href="#" class="link-arrow uniswap-link">Read answer →</a>
+            </div>
+            <div class="guide-card">
+                <div class="guide-tag">Guide 03</div>
+                <h3>How to Swap Tokens on Uniswap</h3>
+                <p>Learn the basic steps for reviewing and completing a token swap safely.</p>
+                <a href="#" class="link-arrow uniswap-link">Read answer →</a>
+            </div>
+            <div class="guide-card">
+                <div class="guide-tag">Guide 04</div>
+                <h3>What Are Uniswap Liquidity Pools?</h3>
+                <p>Explore how token reserves help facilitate decentralized trading.</p>
+                <a href="#" class="link-arrow uniswap-link">Read answer →</a>
+            </div>
+            <div class="guide-card">
+                <div class="guide-tag">Guide 05</div>
+                <h3>What Is Impermanent Loss?</h3>
+                <p>Understand how liquidity positions can differ from simply holding tokens.</p>
+                <a href="#" class="link-arrow uniswap-link">Read answer →</a>
+            </div>
+            <div class="guide-card">
+                <div class="guide-tag">Guide 06</div>
+                <h3>What Is Slippage?</h3>
+                <p>Learn why the execution price may differ from the expected swap price.</p>
+                <a href="#" class="link-arrow uniswap-link">Read answer →</a>
+            </div>
+            <div class="guide-card">
+                <div class="guide-tag">Guide 07</div>
+                <h3>What Is Price Impact?</h3>
+                <p>Understand how trade size and available liquidity can affect a quote.</p>
+                <a href="#" class="link-arrow uniswap-link">Read answer →</a>
+            </div>
+            <div class="guide-card">
+                <div class="guide-tag">Guide 08</div>
+                <h3>What Are Ethereum Gas Fees?</h3>
+                <p>Learn what gas fees pay for and why network fees fluctuate.</p>
+                <a href="#" class="link-arrow uniswap-link">Read answer →</a>
+            </div>
+            <div class="guide-card">
+                <div class="guide-tag">Guide 09</div>
+                <h3>How to Connect a Wallet Safely</h3>
+                <p>Review practical precautions before connecting a crypto wallet.</p>
+                <a href="#" class="link-arrow uniswap-link">Read answer →</a>
+            </div>
+            <div class="guide-card">
+                <div class="guide-tag">Guide 10</div>
+                <h3>What Is a Token Approval?</h3>
+                <p>Understand how token approvals can authorize smart contracts to spend tokens.</p>
+                <a href="#" class="link-arrow uniswap-link">Read answer →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <div class="logo footer-logo">
+                        <span class="logo-icon">✿</span> Uniswap
+                    </div>
+                    <p>Independent educational resource. Not affiliated with Uniswap Labs.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Protocol</h5>
+                    <ul>
+                        <li><a href="#" class="uniswap-link">Swap</a></li>
+                        <li><a href="#" class="uniswap-link">Explore</a></li>
+                        <li><a href="#" class="uniswap-link">Pools</a></li>
+                        <li><a href="#" class="uniswap-link">Tokens</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Community</h5>
+                    <ul>
+                        <li><a href="#" class="uniswap-link">Governance</a></li>
+                        <li><a href="#" class="uniswap-link">Discord</a></li>
+                        <li><a href="#" class="uniswap-link">Twitter</a></li>
+                        <li><a href="#" class="uniswap-link">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Developers</h5>
+                    <ul>
+                        <li><a href="#" class="uniswap-link">Documentation</a></li>
+                        <li><a href="#" class="uniswap-link">GitHub</a></li>
+                        <li><a href="#" class="uniswap-link">API</a></li>
+                        <li><a href="#" class="uniswap-link">Bug Bounty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="#" class="uniswap-link">Help center</a></li>
+                        <li><a href="#" class="uniswap-link">FAQs</a></li>
+                        <li><a href="#" class="uniswap-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>About</h5>
+                    <ul>
+                        <li><a href="#" class="uniswap-link">About Uniswap</a></li>
+                        <li><a href="#" class="uniswap-link">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>© 2024 Uniswap Learning Journal. All rights reserved.</div>
+                <div class="footer-bottom-links">
+                    <a href="#" class="uniswap-link">Privacy Policy</a>
+                    <a href="#" class="uniswap-link">About Us</a>
+                    <a href="#" class="uniswap-link">Contact Us</a>
+                    <a href="#" class="uniswap-link">Terms of Use</a>
+                    <a href="#" class="uniswap-link">Editorial Policy</a>
+                    <a href="#" class="uniswap-link">Disclaimer</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
